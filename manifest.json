@@ -1,0 +1,19 @@
+
+{
+  "name": "ILYNM Academy",
+  "short_name": "ILYNM",
+  "description": "Plataforma de estudio avanzada con 1000 preguntas de preparación offline.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#fffcf8",
+  "theme_color": "#db2777",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/616/616430.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

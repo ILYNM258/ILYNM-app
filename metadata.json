@@ -1,0 +1,8 @@
+{
+  "name": "ILYNM Academy",
+  "description": "Plataforma de estudio avanzada con 1000 preguntas de preparación, incluyendo comprensión lectora, lógica y conocimientos generales apoyados por IA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

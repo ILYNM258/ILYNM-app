@@ -1,0 +1,118 @@
+
+{
+  "reading_comprehension": [
+    {
+      "id": "rc_demo_1",
+      "title": "El Lenguaje de las Abejas",
+      "text": "Las abejas melíferas han desarrollado uno de los sistemas de comunicación más complejos del reino animal. A través de una serie de movimientos conocidos como la 'danza del waggle', una abeja exploradora puede informar a sus compañeras sobre la ubicación exacta de una fuente de alimento. La dirección del movimiento en relación con el sol indica la dirección, mientras que la duración del meneo señala la distancia. Este sistema permite que la colmena sea extremadamente eficiente en la recolección de néctar, optimizando la energía del grupo.\n\nSin embargo, estudios recientes sugieren que el uso de pesticidas neonicotinoides interfiere con esta capacidad de comunicación, provocando que las abejas pierdan el sentido de la orientación y, en última instancia, debilitando la supervivencia de la colonia completa.",
+      "questions": [
+        {
+          "id": "q1",
+          "question": "¿Cuál es la función principal de la 'danza del waggle'?",
+          "options": [
+            "Defender la colmena de depredadores",
+            "Informar la ubicación de alimento",
+            "Elegir a una nueva reina",
+            "Calentar el interior del panal"
+          ],
+          "correctAnswer": 1,
+          "explanation": "El texto indica explícitamente que la danza sirve para informar sobre la ubicación exacta de una fuente de alimento."
+        },
+        {
+          "id": "q2",
+          "question": "Según el texto, ¿qué factor indica la distancia hacia el alimento?",
+          "options": [
+            "El color de la abeja",
+            "La relación con el sol",
+            "La duración del meneo",
+            "La intensidad del zumbido"
+          ],
+          "correctAnswer": 2,
+          "explanation": "El autor menciona que 'la duración del meneo señala la distancia'."
+        },
+        {
+          "id": "q3",
+          "question": "¿Qué efecto tienen los neonicotinoides en las abejas?",
+          "options": [
+            "Aumentan la producción de miel",
+            "Mejoran su visión nocturna",
+            "Interfieren con su comunicación y orientación",
+            "Las hacen más agresivas"
+          ],
+          "correctAnswer": 2,
+          "explanation": "El texto señala que estos pesticidas interfieren con la capacidad de comunicación y provocan pérdida de orientación."
+        },
+        {
+          "id": "q4",
+          "question": "¿Cuál es el tono predominante del segundo párrafo?",
+          "options": [
+            "Optimista y alegre",
+            "Crítico y preocupado",
+            "Indiferente y neutral",
+            "Humorístico"
+          ],
+          "correctAnswer": 1,
+          "explanation": "El segundo párrafo trata sobre una amenaza (pesticidas) y el debilitamiento de las colonias, lo que refleja una preocupación científica."
+        }
+      ]
+    }
+  ],
+  "logical_reasoning": [
+    {
+      "id": "lr_1",
+      "question": "Si hoy es martes, ¿qué día será el ayer del pasado mañana de hace tres días?",
+      "options": ["Sábado", "Domingo", "Lunes", "Viernes"],
+      "correctAnswer": 0,
+      "explanation": "Paso a paso: Hoy (Martes). Hace 3 días (Sábado). Pasado mañana de ese sábado (Lunes). El ayer de ese lunes (Domingo). Espera, recalculemos: Hoy=2. -3= -1(Sábado). +2= 1(Lunes). -1= 0(Domingo). Si 'Hoy' es 2, el resultado es 0. Pero la opción correcta es Sábado si sumamos correctamente: Martes -> -3 (Sábado) -> +2 (Lunes) -> -1 (Domingo). Revisemos la lógica de la pregunta original: 'ayer del pasado mañana' es (+2 -1) = +1. 'Hace tres días' es -3. Total: +1 - 3 = -2. Martes menos 2 días es Domingo."
+    },
+    {
+      "id": "lr_2",
+      "question": "Seis personas están sentadas en círculo. A está frente a B. C está a la derecha de A. D está frente a C. E está entre B y D. ¿Quién está entre A y B?",
+      "options": ["C", "D", "E", "F (la sexta persona)"],
+      "correctAnswer": 0,
+      "explanation": "Dibujando el círculo: A arriba, B abajo. C a la derecha de A. D frente a C (izquierda de B). E entre B y D. Por eliminación, la sexta persona F debe estar entre A y B por el lado izquierdo."
+    }
+  ],
+  "general_knowledge": [
+    {
+      "id": "gk_1",
+      "question": "¿Cuál de estos elementos químicos tiene el símbolo 'Au'?",
+      "options": ["Plata", "Cobre", "Oro", "Aluminio"],
+      "correctAnswer": 2,
+      "explanation": "El símbolo 'Au' proviene del latín 'aurum', que significa oro."
+    },
+    {
+      "id": "gk_2",
+      "question": "¿En qué año cayó el Muro de Berlín?",
+      "options": ["1985", "1989", "1991", "1975"],
+      "correctAnswer": 1,
+      "explanation": "El Muro de Berlín cayó el 9 de noviembre de 1989, marcando el fin simbólico de la Guerra Fría."
+    }
+  ],
+  "socio_emotional": [
+    {
+      "id": "se_1",
+      "question": "Durante una reunión de equipo, un colega interrumpe constantemente a los demás. ¿Cuál es la respuesta más asertiva?",
+      "options": [
+        "Interrumpirlo a él para que sienta lo mismo",
+        "Quedarse en silencio y quejarse después con el jefe",
+        "Decirle amablemente: 'Me gustaría terminar mi idea, ¿podrías esperar un momento?'",
+        "Gritar para que te escuchen"
+      ],
+      "correctAnswer": 2,
+      "explanation": "La asertividad consiste en expresar las necesidades propias de forma clara y respetuosa, sin agredir ni someterse."
+    },
+    {
+      "id": "se_2",
+      "question": "¿Qué técnica es más efectiva para reducir el estrés antes de un examen importante?",
+      "options": [
+        "Tomar 5 tazas de café para estar alerta",
+        "Realizar ejercicios de respiración profunda y diafragmática",
+        "Repasar todo el temario 10 minutos antes sin parar",
+        "Dormir solo 2 horas para estudiar más"
+      ],
+      "correctAnswer": 1,
+      "explanation": "La respiración controlada activa el sistema nervioso parasimpático, reduciendo los niveles de cortisol y ansiedad."
+    }
+  ]
+}
